@@ -1,0 +1,64 @@
+{
+  "run_id": "20261129T132641Z",
+  "started_at": "2026-11-29T13:26:41+00:00",
+  "runner": "github_actions",
+  "sources": [
+    {
+      "id": "google_news_ysvn",
+      "type": "google_news",
+      "enabled": true,
+      "status": "ok",
+      "collected": 104,
+      "new": 2
+    },
+    {
+      "id": "manual_inbox",
+      "type": "manual",
+      "enabled": true,
+      "status": "ok",
+      "collected": 0,
+      "new": 0
+    },
+    {
+      "id": "youtube",
+      "type": "youtube",
+      "enabled": true,
+      "status": "ok",
+      "collected": 390,
+      "new": 237
+    },
+    {
+      "id": "fb_gieo_mam_tich_san",
+      "type": "facebook",
+      "enabled": false,
+      "status": "skipped",
+      "collected": 0,
+      "new": 0
+    },
+    {
+      "id": "zalo_group_example",
+      "type": "zalo",
+      "enabled": false,
+      "status": "skipped",
+      "collected": 0,
+      "new": 0
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "sources_configured": 3,
+    "sources_ok": 3,
+    "sources_partial": 0,
+    "sources_failed": 0,
+    "collected": 494,
+    "new": 239,
+    "duplicate": 247,
+    "too_old": 1,
+    "watching": 8,
+    "relevant_new": 8,
+    "relevant_new_layer2": 7,
+    "hot_new_layer1": 1,
+    "pending_total": 56
+  },
+  "finished_collect_at": "2026-11-29T13:26:49+00:00"
+}
