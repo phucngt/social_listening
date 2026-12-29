@@ -1,0 +1,71 @@
+{
+  "run_id": "20261229T093953Z",
+  "started_at": "2026-12-29T09:39:53+00:00",
+  "runner": "github_actions",
+  "sources": [
+    {
+      "id": "google_news_ysvn",
+      "type": "google_news",
+      "enabled": true,
+      "status": "ok",
+      "collected": 196,
+      "new": 0
+    },
+    {
+      "id": "manual_inbox",
+      "type": "manual",
+      "enabled": true,
+      "status": "ok",
+      "collected": 0,
+      "new": 0
+    },
+    {
+      "id": "youtube",
+      "type": "youtube",
+      "enabled": true,
+      "status": "partial",
+      "collected": 140,
+      "new": 36
+    },
+    {
+      "id": "fb_gieo_mam_tich_san",
+      "type": "facebook",
+      "enabled": false,
+      "status": "skipped",
+      "collected": 0,
+      "new": 0
+    },
+    {
+      "id": "zalo_group_example",
+      "type": "zalo",
+      "enabled": false,
+      "status": "skipped",
+      "collected": 0,
+      "new": 0
+    }
+  ],
+  "errors": [
+    {
+      "at": "2026-12-29T09:40:02+00:00",
+      "component": "youtube",
+      "cause": "commentThreads _9Q7eDmZ85c: HTTP 400 processingFailure: The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid. Check the structure of the <code>commentThread</code> resource in the request body to ensure that it is valid.; commentThreads 3uj9-t1xwYE: HTTP 400 processingFailure: The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid. Check the structure of the <code>commentThread</code> resource in the request body to ensure that it is valid.",
+      "impact": "Thu thập được một phần dữ liệu của nguồn"
+    }
+  ],
+  "stats": {
+    "sources_configured": 3,
+    "sources_ok": 2,
+    "sources_partial": 1,
+    "sources_failed": 0,
+    "collected": 336,
+    "new": 36,
+    "duplicate": 285,
+    "too_old": 0,
+    "watching": 15,
+    "relevant_new": 3,
+    "relevant_new_layer2": 2,
+    "hot_new_layer1": 1,
+    "pending_total": 413
+  },
+  "finished_collect_at": "2026-12-29T09:40:02+00:00"
+}
